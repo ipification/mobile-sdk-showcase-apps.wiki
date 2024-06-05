@@ -2,6 +2,27 @@
 
 ## Version History
 
+### Version 2.0.18 - 2023-09-14
+- Synced with native SDK v2.0.18.
+
+### Version 2.0.17 - 2023-02-28
+- Synced with native SDK v2.0.16.
+
+### Version 2.0.16 - 2022-11-18
+- Synced with native SDK v2.0.16.
+
+### Version 2.0.14 - 2022-09-16
+- Synced with native SDK v2.0.14.
+
+### Version 2.0.5 - 2022-05-27
+- Synced with native SDK v2.0.5.
+
+### Version 2.0.1 - 2022-04-11
+- Synced with native SDK v2.0.1.
+
+### Version 1.8 - 2022-03-22
+- Synced with native SDK v1.8.
+
 ### Version 1.7 - 2021-10-06
 - Synced with native SDK v1.7.
 
