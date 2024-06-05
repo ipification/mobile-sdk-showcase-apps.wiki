@@ -1,4 +1,3 @@
-# [Android SDK] Change Logs
 
 ## Version History
 
