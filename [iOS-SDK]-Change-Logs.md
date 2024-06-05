@@ -1,0 +1,85 @@
+## Version History
+
+### Version 2.0.11 - May 25, 2023
+- Updated IM: Automode.
+- Fixed issue #21.
+
+### Version 2.0.10 - Nov 18, 2022
+- Improved error logs.
+- Added settings to enable/disable sending logs.
+
+### Version 2.0.9 - Nov 9, 2022
+- Implemented error log to server.
+
+### Version 2.0.8 - 2022-08-17
+- Improved ENV variable.
+
+### Version 2.0.7 - 2022-08-04
+- Fixed bug with wrong data packet.
+
+### Version 2.0.6 - 2022-04-27
+- Updated IM flows.
+- Fixed bug causing crash from header.
+
+### Version 2.0.5 - 2022-04-20
+- Updated IM flows.
+
+### Version 2.0.4 - 2022-04-11
+- Updated IM flows.
+
+### Version 2.0.3 - 2022-04-15
+- Updated IM flows.
+
+### Version 2.0.2 - 2022-04-12
+- Updated IM flows.
+
+### Version 2.0.1 - 2022-04-11
+- Updated IM flows.
+
+### Version 2.0 - 2022-02-21
+- Added IM flows.
+
+### Version 1.8 - 2021-11-12
+- Added device headers.
+- Bug fix: Crash issue on no-sim card phone.
+
+### Version 1.7 - 2021-10-07
+- Supports cookies.
+- Trimmed spaces in `login_hint` and `phone` parameters.
+
+### Version 1.6.3 - 2021-09-30
+- Bug fix: Duplicated error message.
+
+### Version 1.6.2 - 2021-09-21
+- Supports `phone` query param in Coverage API.
+
+### Version 1.6.1 - 2021-09-15
+- Supports `operator_code` in Coverage API.
+
+### Version 1.6 - 2021-09-03
+- Implemented connection via network framework for iOS 12+.
+- Supports `mnc` & `mcc` in the request parameter.
+
+### Version 1.5 - 2021-05-17
+- Updated redirect checking function.
+- Added `send_device_info` function.
+
+### Version 1.4 - 2021-04-09
+- Supports external redirect URLs.
+- Added `setState` function.
+
+### Version 1.3 - 2021-01-28
+- Introduced `mobile_id` field in JWT response.
+- Added new image describing MobileID.
+- Added `state` param in initial request as an example.
+- Removed section 'Add a Run Script to remove unused architectures (distribution)' (deprecated).
+- Rebuilt the framework as an XCFramework to support Xcode 12.3 ([reference](https://developer.apple.com/forums/thread/669411)).
+- Bug fixes: VoLTE.
+
+### Version 1.2 - 2020-11-13
+- Updated Run Script for distribution (Page 8).
+- Rebuilt with Xcode 12.2 (iOS 14.2).
+
+### Version 1.1 - 2020-10-02
+- Updated handling redirect flow.
+- Rebuilt with Xcode 12.0.1 (iOS 14).
