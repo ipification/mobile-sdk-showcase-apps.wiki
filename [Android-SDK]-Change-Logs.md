@@ -31,6 +31,10 @@
 ### Version 2.0.15 - 2022-11-01
 - Added auto submission of errors to the IP server.
 
+### Version 2.0.14.1 - 2024-06-05
+- Added check to prevent secondary callback
+- Disabled retryfailure of OKHTTP3
+
 ### Version 2.0.14 - 2022-08-24
 - Added session params.
 
