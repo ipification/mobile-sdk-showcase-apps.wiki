@@ -1,5 +1,9 @@
 ## Version History
 
+### Version 2.0.12 - Jun 10, 2024
+- Removed third-party support for forcing cellular connections on iOS versions under 12.
+- Updated the Consent ID variable.
+
 ### Version 2.0.11 - May 25, 2023
 - Updated IM: Automode.
 - Fixed issue #21.
