@@ -24,6 +24,7 @@ Log.d("IP Logs", IPLogs.getInstance().LOG)
 
 ## iOS
 
+### Enabling Debug Mode
 
 To enable debug mode for IPification, add the following code snippet within your initialization function:
 
