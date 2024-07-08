@@ -1,8 +1,12 @@
 ## Version History
 
-### Version 2.0.12 - Jun 10, 2024
-- Removed third-party support for forcing cellular connections on iOS versions under 12.
+### Version 2.1.0 - Jul 08, 2024
+- Removed third-party support for forcing cellular connections on iOS versions below 12.
 - Updated the Consent ID variable.
+- Changed the default setting for sending error reports to true.(#25)
+- Updated the function names `checkCoverage` and `startAuthorization` to `startCheckCoverage` and `startAuthentication` (synchronized with Android). (#24)
+- Set default scope to PNV scope.(#26)
+- Updated the errorCode list (document).
 
 ### Version 2.0.11 - May 25, 2023
 - Updated IM: Automode.
