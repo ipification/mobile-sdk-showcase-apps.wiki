@@ -1,4 +1,6 @@
 ## Version History
+### Version 2.1.1 - Jul 26, 2024
+- Bug fixed #27 (The SDK reads the wrong CLIENT_ID if client projects are using the same KEY in info.plist, even though it has been deprecated since 2.0).
 
 ### Version 2.1.0 - Jul 08, 2024
 - Removed third-party support for forcing cellular connections on iOS versions below 12.
