@@ -41,7 +41,7 @@ To retrieve and print logs, include the following code in the callback of the IP
 ```swift
 ...
 // Retrieve and print logs in the IPification callback
-print(IPConfiguration.sharedInstance.log)
+print(IPLogs.sharedInstance.log)
 ...
 ```
 
