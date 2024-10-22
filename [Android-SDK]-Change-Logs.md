@@ -1,5 +1,11 @@
 # Version History
 
+## Version 2.1.4 - Oct 22 2024
+- Disabled auto-generated state parameter.
+- Changed the STAGE domain.
+- Added whitelist domain configuration for the UK.
+- Enabled retrieval of private IP.
+
 ## Version 2.1.3 - Jul 08 2024
 - Bug Fixed #40 (issued on 1010-HK), #42 (empty scope).
 - Changed default to TRUE for auto submission of error reports to the IP server. (`IPConfiguration.getInstance().sendErrorReportsEnabled = true/false`).
