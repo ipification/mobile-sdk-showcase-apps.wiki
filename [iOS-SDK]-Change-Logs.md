@@ -1,4 +1,10 @@
 ## Version History
+
+### Version 2.1.2 - Oct 25 2024
+- Disabled auto-generated state parameter.
+- Changed the STAGE domain.
+- Enabled retrieval of private IP.
+
 ### Version 2.1.1 - Jul 26, 2024
 - Bug fixed #27 (The SDK reads the wrong CLIENT_ID if client projects are using the same KEY in info.plist, even though it has been deprecated since 2.0).
 
