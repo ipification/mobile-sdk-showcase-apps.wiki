@@ -1,5 +1,12 @@
 # Version History
 
+## Version 2.1.5 - Nov 26 2024
+- Updated the whitelist for Smartfren.
+
+## Version 2.1.4.1 - Oct 27 2024
+- Fixed IM Bug.
+- Updated the header key for private IP.
+
 ## Version 2.1.4 - Oct 22 2024
 - Disabled auto-generated state parameter.
 - Changed the STAGE domain.
