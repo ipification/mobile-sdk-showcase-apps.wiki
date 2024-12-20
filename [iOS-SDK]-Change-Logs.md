@@ -1,5 +1,12 @@
 ## Version History
 
+### Version 2.1.3.1 - Dec 20 2024
+- Built in Xcode 16 with Bitcode disabled
+
+### Version 2.1.3 - Dec 19 2024
+- Enabled auto-generated state parameter.
+- Updated SIM information in headers following the deprecation of Carrier functionality
+
 ### Version 2.1.2 - Oct 25 2024
 - Disabled auto-generated state parameter.
 - Changed the STAGE domain.
