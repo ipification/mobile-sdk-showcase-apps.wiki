@@ -1,5 +1,9 @@
 # Version History
 
+
+## Version 2.1.6 - Jan 26 2024
+- Bug Fixed for setState()
+
 ## Version 2.1.5 - Nov 26 2024
 - Updated the whitelist for Smartfren.
 
