@@ -1,5 +1,7 @@
 # Version History
 
+## Version 2.1.6.1 - Jan 24 2025
+- Bug Fixed for IM
 
 ## Version 2.1.6 - Jan 18 2025
 - Bug Fixed for setState()
