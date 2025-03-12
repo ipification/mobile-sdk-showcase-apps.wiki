@@ -2,7 +2,7 @@
 
 ## Version History
 
-### Version 2.0.20 - 2023-09-14
+### Version 2.0.20 - 2025-03-12
 - Synced with native SDK android v2.0.18.6 and iOS 2.0.11.5.
 
 ### Version 2.0.18 - 2023-09-14
