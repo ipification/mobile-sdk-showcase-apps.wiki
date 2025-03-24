@@ -1,4 +1,9 @@
 ## Version History
+### Version 2.1.5 - Feb 28 2025
+- Fixed incorrect private ip isssue
+
+### Version 2.1.4 - Feb 20 2025
+- Correct the version (3)
 
 ### Version 2.1.3.1 - Dec 20 2024
 - Built in Xcode 16 with Bitcode disabled
