@@ -1,5 +1,8 @@
 # Version History
 
+## Version 2.1.7 - Mar 21 2025
+- Updated the whitelist for ARG
+
 ## Version 2.1.6.1 - Jan 24 2025
 - Bug Fixed for IM
 
