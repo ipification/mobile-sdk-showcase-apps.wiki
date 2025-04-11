@@ -21,7 +21,24 @@ To retrieve and print logs, include the following code in the callback of the IP
 Log.d("IP Logs", IPLogs.getInstance().LOG)
 ...
 ```
+for example:
 
+```
+val authCallback = object : IPificationCallback
+{
+    override fun onSuccess(authResponse: AuthResponse) {
+        // received code, call your Token Exchange API with {authResponse.getCode()} (2.3)
+        Log.d("IP Logs", IPLogs.getInstance().LOG)
+    }
+    override fun onError(error: IPificationError) {
+        // error, handle it with another auth service
+        Log.d("IP Logs", IPLogs.getInstance().LOG)
+    }
+    override fun onIMCancel() {
+        // hide loading view , or do nothing
+    }
+}
+```
 ## iOS
 
 ### Enabling Debug Mode
@@ -44,4 +61,18 @@ To retrieve and print logs, include the following code in the callback of the IP
 print(IPLogs.sharedInstance.log)
 ...
 ```
-
+for example:
+```
+authorizationService.callbackSuccess = { (response) -> Void in   
+    if(response.getCode() != nil){
+        // call your Token Exchange API with {response.getCode()}
+    }else{
+        // problem, fallback it to another auth service flow
+    }
+    print(IPLogs.sharedInstance.log)
+}
+authorizationService.callbackFailed = { (error) -> Void in
+    // problem, fallback to another auth service flow
+    print(IPLogs.sharedInstance.log)
+}
+```
