@@ -1,5 +1,12 @@
 # Version History
 
+## Version 2.1.8.1 - April 28 2025
+- Remove user-agent of telco requests
+- Add new domain config for Sri Lanka - ideabiz.lk
+
+## Version 2.1.8 - April 14 2025
+- Expose the timeout constant of requesting network 
+
 ## Version 2.1.7 - Mar 21 2025
 - Updated the whitelist for ARG
 
