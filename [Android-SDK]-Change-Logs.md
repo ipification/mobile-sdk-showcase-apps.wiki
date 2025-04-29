@@ -1,7 +1,7 @@
 # Version History
 
 ## Version 2.1.8.1 - April 28 2025
-- Remove user-agent of telco requests
+- Remove user-agent of telco requests (#44)
 - Add new domain config for Sri Lanka - ideabiz.lk
 
 ## Version 2.1.8 - April 14 2025
