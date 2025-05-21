@@ -1,8 +1,8 @@
 # Version History
 
 ## Version 2.1.9 - May 21 2025
-- Change boolean variable to automicBoolean
-- Config domain_path for new region server (ID)
+- Changed boolean variable to `AtomicBoolean`
+- Configured `domain_path` for new regional server (ID)
 
 ## Version 2.1.8.1 - April 28 2025
 - Remove user-agent of telco requests (#44)
