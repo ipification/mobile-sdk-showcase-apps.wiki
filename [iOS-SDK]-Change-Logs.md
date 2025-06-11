@@ -1,4 +1,14 @@
 ## Version History
+
+### Version 2.1.8 - Jun 09 2025
+- Disable validation when the client uses request parameters
+
+### Version 2.1.7 - Jun 05 2025
+- Support base URL for custom-region servers
+
+### Version 2.1.6 - April 09 2025
+- Disable validation when using a custom URL
+
 ### Version 2.1.5 - Feb 28 2025
 - Fixed incorrect private ip isssue
 
