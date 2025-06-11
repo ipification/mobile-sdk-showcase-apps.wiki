@@ -1,5 +1,14 @@
 # Version History
 
+## Version 2.1.9.3- Jun 11 2025
+- Fix issue no state when user not use setState function
+
+## Version 2.1.9.2 - Jun 06 2025
+- Disable validation when the client uses request parameters
+
+## Version 2.1.9.1 - Jun 05 2025
+- Improve network process
+
 ## Version 2.1.9 - May 21 2025
 - Changed boolean variable to `AtomicBoolean`
 - Configured `BASE_URL` for new regional server (ID)
