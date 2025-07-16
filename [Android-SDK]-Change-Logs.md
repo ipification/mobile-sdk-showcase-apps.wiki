@@ -1,5 +1,9 @@
 # Version History
 
+## Version 2.1.10- Jul 16 2025
+- Improve network process
+- Added retry mechanism for forcing cellular network and HTTP requests to improve conversion
+
 ## Version 2.1.9.3- Jun 11 2025
 - Fix issue no state when user not use setState function
 
