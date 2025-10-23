@@ -1,4 +1,7 @@
 ## Version History
+### Version 2.1.9 - Sept 03 2025
+- Fixed state issue
+- Removed deprecated header
 
 ### Version 2.1.8 - Jun 09 2025
 - Disable validation when the client uses request parameters
