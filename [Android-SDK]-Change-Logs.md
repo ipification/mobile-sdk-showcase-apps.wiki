@@ -1,7 +1,7 @@
 # Version History
 ## Version 2.1.12 - Nov 17 2025
-- Add feature to enable to force cellular on the whole app
-- Add function to support getting number via TelephonyManager
+- Add a feature that allows forcing cellular connectivity across the whole app.
+- Add a function that supports obtaining the phone number using TelephonyManager.
 
 ## Version 2.1.11.1 - Oct 27 2025
 - Allow to update the log's endpoint
