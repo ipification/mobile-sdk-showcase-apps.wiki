@@ -1,4 +1,8 @@
 ## Version History
+
+### Version 2.1.10 - Jan 20 2026
+- Fixed URL-encoding issue.
+
 ### Version 2.1.9 - Sept 03 2025
 - Fixed state issue
 - Removed deprecated header
