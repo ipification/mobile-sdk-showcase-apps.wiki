@@ -1,5 +1,12 @@
 ## Version History
 
+### Version 2.1.12 - May 13 2026
+- Fixed compile issue.
+
+### Version 2.1.11 - May 12 2026
+- Added SMS capability.
+
+
 ### Version 2.1.10 - Jan 20 2026
 - Fixed URL-encoding issue.
 
