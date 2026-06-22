@@ -1,4 +1,7 @@
 # Version History
+## Version 2.2.1 - Jun 22 2026
+Release with open source
+
 ## Version 2.1.15 - May 12 2026
 - Introduced TS43 support.
 - Added SMS capability.
