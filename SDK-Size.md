@@ -1,3 +1,3 @@
 **Android**: 766.9 KB
 
-**iOS**: 3.23 MB
+**iOS**: 578 kB - Installation Size: 990Kb
