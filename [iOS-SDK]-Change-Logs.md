@@ -1,5 +1,11 @@
 ## Version History
 
+### Version 2.2.0 - Jun 22 2026
+- Release with open source
+
+### Version 2.1.14 - May 18 2026
+- Improve File Size
+
 ### Version 2.1.12 - May 13 2026
 - Fixed compile issue.
 
