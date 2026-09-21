@@ -1,11 +1,5 @@
 # Version History
 
-## Version 2.2.9 - Sep 17, 2026
-- Added host app information to the request headers: `app-package`, `app-version`, `app-build` (same header names as the iOS SDK).
-- Added root detection; the result is sent in the `rooted` request header.
-- Error reports now carry the `state` of the request that failed.
-- TS43 and SMS backend requests now include the SDK, app, device and carrier headers, consistent with the IP request.
-
 ## Version 2.2.8 - Sep 14, 2026
 - Custom parameters and headers can be scoped per authentication channel (IP / TS43 / SMS) via `AuthRequest.Builder`.
 - Improved redirect handling: the callback URI is matched by scheme, host and path.
