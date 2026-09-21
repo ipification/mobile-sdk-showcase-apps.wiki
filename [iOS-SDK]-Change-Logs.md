@@ -1,6 +1,6 @@
 ## Version History
 
-### Version 2.2.1 - Sep 17, 2026
+### Version 2.2.1 - Sep 25, 2026
 - Added `MultiAuthCallback.onSMSSuccess` and `verifySMSOTP(otpCode:authReqId:nonce:)` so the SMS OTP result is delivered on the same callback after an IP → SMS fallback.
 - `IPificationTheme` and `IPificationLocale` values can now be set individually.
 - Error reports now send `state` as a separate field and always include `login_hint`.
