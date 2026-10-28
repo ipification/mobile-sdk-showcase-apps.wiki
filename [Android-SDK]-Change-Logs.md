@@ -35,6 +35,7 @@
 ## Version 2.1.15 - May 12, 2026
 - Introduced TS43 support.
 - Added SMS capability.
+- Requires Kotlin 2.2.21
 
 ## Version 2.1.12 - Nov 17, 2025
 - Add a feature that allows forcing cellular connectivity across the whole app.
