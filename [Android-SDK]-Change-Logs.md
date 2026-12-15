@@ -1,4 +1,14 @@
 # Version History
+## Version 2.2.9 - Oct 06, 2026
+- IP channel requests include a `rooted` header (`yes`/`no`). Detection is best-effort, for diagnostics only, and does not block authentication.
+- Requests header include an `error-report` header (`on`/`off`) reflecting `sendErrorReportsEnabled`.
+- `IPificationError` exposes the `state` captured when the error was created, when one is available.
+
+### Changed
+- Error reports use the `state` captured with the error, so a newer request no longer overwrites it. It is also sent as a separate `state` field.
+- Device diagnostics now include root status, host app information and error-reporting status.
+- **Privacy note:** device diagnostics now show the full input phone number (previously only the last 4 digits). This affects `IPConfiguration.generateDeviceInfo()` and the TS.43 debug log (`debug = true`). Keep `debug` off in production and handle this output as personal data.
+
 
 ## Version 2.2.8 - Sep 14, 2026
 - Custom parameters and headers can be scoped per authentication channel (IP / TS43 / SMS) via `AuthRequest.Builder`.
